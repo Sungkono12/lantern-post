@@ -1,0 +1,3 @@
+# Submit pack (parent browser, itch.io agentraman21)
+Targets: Jingle to New Year Play & Talk Jam https://itch.io/jam/play-talk-jam (deadline 28 Dec 2026 21:00 JST = 19:00 WIB, 6+ gift-card slots, must also comment on 1 other game) and Christmas Game Jam GDGoC CTU https://itch.io/jam/xmasjamgdg (deadline 20 Dec 2026 23:59, timezone unstated on page, certificates/top-3 spotlight; built inside 14-20 Dec window) and LiamDoesStuff Jam #1 https://itch.io/jam/liamdoesstuff-jam-1 (26 Dec 23:59 ET = 27 Dec 11:59 WIB, feature prizes).
+Steps: create itch project, upload lantern-post.zip (index.html at root), HTML5 playable, cover from screenshot, publish, submit to each jam, comment honestly on one Jingle entry. Title/tagline/description in README. AI disclosure: code AI-assisted.
